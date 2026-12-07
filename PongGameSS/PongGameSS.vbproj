@@ -17,6 +17,7 @@
 
    <PropertyGroup Condition="'$(TargetFramework)' != ''">
       <TfmName>$(TargetFramework.Replace('-windows', ''))</TfmName>
+      <TfmName Condition="'$(TargetFramework)' == 'net48'">net4.8</TfmName>
       <OutputPath>..\bin\$(Configuration)\$(TfmName) $(Platform)\</OutputPath>
       <IntermediateOutputPath>obj\$(Configuration)\$(TfmName) $(Platform)\</IntermediateOutputPath>
    </PropertyGroup>
