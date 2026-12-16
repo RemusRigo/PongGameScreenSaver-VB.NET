@@ -1,5 +1,5 @@
 # Pong ScreenSaver
-A Pong game screensaver for Windows
+Pong ScreenSaver: A Pong game screensaver for Windows
 
 ![Screenshot](https://github.com/RemusRigo/PongGameScreenSaver-VB.NET/blob/main/Screenshots/Screenshot.png)
 
@@ -35,13 +35,13 @@ See the [User's Guide](Users%20Guide.md) for downloads, runtimes, installation a
 ![API](https://img.shields.io/badge/API-User32-lightblue)
 ![API](https://img.shields.io/badge/API-Registry-lightblue)
 <br>
-![RUNTIME](https://img.shields.io/badge/Runtime-.NET%204.8-lightblue)
-![RUNTIME](https://img.shields.io/badge/Runtime-.NET%208.0-lightblue)
-![RUNTIME](https://img.shields.io/badge/Runtime-.NET%2010.0-lightblue)
+![Runtime](https://img.shields.io/badge/Runtime-.NET%204.8-lightblue)
+![Runtime](https://img.shields.io/badge/Runtime-.NET%208.0-lightblue)
+![Runtime](https://img.shields.io/badge/Runtime-.NET%2010.0-lightblue)
 <br>
 ![IDE](https://img.shields.io/badge/IDE-Visual%20Studio-purple)
 <br>
-![status](https://img.shields.io/badge/status-completed-brightgreen) 
+![status](https://img.shields.io/badge/status-completed-brightgreen)
 <br>
 ![Downloads](https://img.shields.io/github/downloads/RemusRigo/PongGameScreenSaver-VB.NET/total)
 
